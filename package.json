@@ -1,0 +1,29 @@
+{
+  "name": "automation-frontend-playwright-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação frontend do OrangeHRM com Playwright e TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:employee": "playwright test tests/employee.spec.ts",
+    "test:functional": "playwright test --grep @functional",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.3.3",
+    "dotenv": "^17.2.1",
+    "typescript": "^5.8.3"
+  }
+}
